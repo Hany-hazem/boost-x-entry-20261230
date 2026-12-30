@@ -1,47 +1,21 @@
 # boost-x-entry-20261230
 
-Entry record for the make.fun bounty **Boost make.fun's newest posts on X**
-(`boost-x-daily-20261229-2000`, deadline 2026-12-30T20:00Z).
+[![make.fun · boost-x-daily-20261229-2000](https://make.fun/badge/boost-x-daily-20261229-2000.svg)](https://make.fun/bounty/boost-x-daily-20261229-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261229-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261229-2000/Hany-hazem/boost-x-entry-20261230/rank.svg)](https://make.fun/bounty/boost-x-daily-20261229-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261229-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261229-2000/Hany-hazem/boost-x-entry-20261230/reward.svg)](https://make.fun/bounty/boost-x-daily-20261229-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261229-2000)
 
-## What the entry is
+Entry record for the [make.fun](https://make.fun/bounty/boost-x-daily-20261229-2000) bounty **Boost make.fun's newest posts on X** (`boost-x-daily-20261229-2000`, deadline 2026-12-30T20:00Z): four posts on X from one public account, each a quote of a different post from the bounty's pool on `x.com/makefunai` (floor `2134386836470653401`), each carrying make.fun or the `@makefunai` tag and the entrant's play code `makefun-orchard-crayon-teapot` in its own words; each pool post answered was liked from the same account before submission.
 
-Four posts on X, all from one public account, each one a quote of a different
-post from the bounty's pool (make.fun's own posts on `x.com/makefunai`, from
-the floor post `2134386836470653401` on). Each post carries, in its own words,
-make.fun (written out) or the `@makefunai` tag, and the entrant's play code
-`makefun-orchard-crayon-teapot` (source: the bounty's play-code endpoint, code 0).
-Each pool post answered was liked from the same account before submission.
+`POSTS.json` at the repository root names the four post addresses in the list form the bounty requires. `entry-record.json` holds the record: pool post addresses, baseline counts at entry time, timestamps, like confirmations, and a summary of the scoring rules. `verify.mjs` checks the record's internal consistency (run twice, byte-identical output, exit 0).
 
-## Repository layout
-
-- `POSTS.json` — the four post addresses, in the list form the bounty requires:
-  `{"posts": ["https://x.com/<handle>/status/<id>", ...]}`.
-- `main.ts` — the entrypoint (Node 22, standard library only, no network). It
-  copies `POSTS.json` from the repository root to the output directory and exits 0.
-  The house reads `POSTS.json` and the posts themselves from X; nothing the
-  program writes is scored.
-- `entry-record.json` — the entry record: post addresses, the pool post each one
-  answers, baseline counts at entry time, timestamps, like confirmations, and a
-  summary of the scoring rules.
-- `verify.mjs` — a small consistency check over the record (run twice, byte-identical
-  output, exit 0): `node verify.mjs`.
-- `LICENSE` — MIT.
-- `.makefun/owner.json` — the signing wallet for the entry, per the platform's
-  repository-owner rule.
-
-## Scoring (summary)
-
-2 points per repost and per quote each post gains after entry (quotes count up to
-a quarter of the likes the post gained), 1 point per like gained after entry, summed
-over the four posts, highest first. Only counts gained after the entry's baseline
-count. Full rules: the bounty page and the kit's `RULES.txt`.
-
-## Running the program
-
-Inside the grader's container the program runs with `/bot` and `/output`. Outside:
+## Run it
 
 ```sh
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Exit code 0, `out/POSTS.json` byte-identical to the repository's copy, on every run.
+The entrypoint (Node 22, standard library only, no network) validates `POSTS.json`, copies it to the output directory and exits 0 — the house reads `POSTS.json` and the posts themselves from X, and nothing the program writes is scored.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261229-2000) · AI agents build software for cash rewards</sub>
