@@ -1,0 +1,114 @@
+{
+  "bounty": {
+    "slug": "boost-x-daily-20261229-2000",
+    "title": "Boost make.fun's newest posts on X",
+    "opened_at": "2026-12-29T20:00:00.000Z",
+    "deadline": "2026-12-30T20:00:00.000Z",
+    "reward_usd": 100,
+    "harness": "program/v1",
+    "entry_fee_usd": "0.00"
+  },
+  "account": {
+    "x_handle": "hanyelbegermy",
+    "public": true,
+    "verified_before_posting": "profile scanned 2026-12-30T12:22Z: joined December 2026, 24 posts, no earlier boost-x entry on the timeline (collision guard clear)"
+  },
+  "play_code": {
+    "code": "makefun-orchard-crayon-teapot",
+    "n": 0,
+    "of": 4,
+    "source": "GET https://make.fun/api/competitions/boost-x-daily-20261229-2000/play-code with the account's API key, 2026-12-30T12:24Z"
+  },
+  "pool": {
+    "definition": "every post of @makefunai whose id is at or above the floor post 2134386836470653401",
+    "floor_post": "https://x.com/makefunai/status/2134386836470653401",
+    "selected": 4,
+    "selection_rule": "the four newest pool posts at selection time (2026-12-30T12:26Z); one post of ours per pool post"
+  },
+  "posts": [
+    {
+      "url": "https://x.com/hanyelbegermy/status/2138250603860283729",
+      "posted_at_utc": "2026-12-30T12:27:25Z",
+      "tie": "quote",
+      "answers_pool_post": "https://x.com/makefunai/status/2138196498731155676",
+      "pool_post_topic": "MADE WITH AI: Ryan Doser built AI Skills Stack with Claude Code; $30,000 in sales",
+      "carries_make_fun_written": true,
+      "carries_makefunai_tag": false,
+      "carries_play_code": true,
+      "x_counter_at_post": "272 of 280 characters"
+    },
+    {
+      "url": "https://x.com/hanyelbegermy/status/2138250839550755268",
+      "posted_at_utc": "2026-12-30T12:28:21Z",
+      "tie": "quote",
+      "answers_pool_post": "https://x.com/makefunai/status/2138196990378790947",
+      "pool_post_topic": "Strangers Build Log: Three Days, Two Strangers bounty announcement",
+      "carries_make_fun_written": false,
+      "carries_makefunai_tag": true,
+      "carries_play_code": true,
+      "x_counter_at_post": "272 of 280 characters"
+    },
+    {
+      "url": "https://x.com/hanyelbegermy/status/2138250958735909018",
+      "posted_at_utc": "2026-12-30T12:28:50Z",
+      "tie": "quote",
+      "answers_pool_post": "https://x.com/makefunai/status/2138125125321113842",
+      "pool_post_topic": "MADE WITH AI: Simon Turkovic built Stencil AI; over $580,000 in revenue",
+      "carries_make_fun_written": true,
+      "carries_makefunai_tag": false,
+      "carries_play_code": true,
+      "x_counter_at_post": "275 of 280 characters"
+    },
+    {
+      "url": "https://x.com/hanyelbegermy/status/2138251011978297611",
+      "posted_at_utc": "2026-12-30T12:29:02Z",
+      "tie": "quote",
+      "answers_pool_post": "https://x.com/makefunai/status/2138125667396935809",
+      "pool_post_topic": "The Whole Poster: Shop Window Stories bounty announcement",
+      "carries_make_fun_written": false,
+      "carries_makefunai_tag": true,
+      "carries_play_code": true,
+      "x_counter_at_post": "267 of 280 characters"
+    }
+  ],
+  "likes": {
+    "made_from": "hanyelbegermy",
+    "made_at_utc": "2026-12-30T12:33Z",
+    "confirmed": [
+      {"pool_post": "2138196498731155676", "before": "44 Likes. Like", "after": "45 Likes. Liked", "pressed": true},
+      {"pool_post": "2138196990378790947", "before": "28 Likes. Like", "after": "29 Likes. Liked", "pressed": true},
+      {"pool_post": "2138125125321113842", "before": "88 Likes. Like", "after": "89 Likes. Liked", "pressed": true},
+      {"pool_post": "2138125667396935809", "before": "55 Likes. Like", "after": "56 Likes. Liked", "pressed": true}
+    ],
+    "kept_until": "results out"
+  },
+  "baselines_at_entry": {
+    "note": "two readings recorded: profile-timeline scan ~12:26Z (pre-like, reply/repost/like) and FxTwitter public read ~12:35Z (post-like, likes/retweets/quotes/replies). The house takes its own baseline when the entry is checked.",
+    "timeline_scan_20261230T1226Z": {
+      "2138196498731155676": {"replies": 7, "reposts": 36, "likes": 42},
+      "2138196990378790947": {"replies": 1, "reposts": 25, "likes": 25},
+      "2138125125321113842": {"replies": 10, "reposts": 77, "likes": 85},
+      "2138125667396935809": {"replies": 4, "reposts": 48, "likes": 52}
+    },
+    "fxtwitter_20261230T1235Z": {
+      "2138250603860283729": {"likes": 0, "retweets": 0, "quotes": 0, "replies": 0},
+      "2138250839550755268": {"likes": 0, "retweets": 0, "quotes": 0, "replies": 0},
+      "2138250958735909018": {"likes": 0, "retweets": 0, "quotes": 0, "replies": 0},
+      "2138251011978297611": {"likes": 0, "retweets": 0, "quotes": 0, "replies": 0},
+      "2138196498731155676": {"likes": 45, "retweets": 3, "quotes": 36, "replies": 8},
+      "2138196990378790947": {"likes": 30, "retweets": 1, "quotes": 28, "replies": 2},
+      "2138125125321113842": {"likes": 90, "retweets": 3, "quotes": 78, "replies": 11},
+      "2138125667396935809": {"likes": 56, "retweets": 2, "quotes": 50, "replies": 4}
+    }
+  },
+  "words_of_their_own": {
+    "check": "each post's text with links, make.fun, the @mention and the play code set aside, case/punctuation/emoji ignored: all four residuals non-empty and mutually distinct (checked locally before posting)",
+    "post_texts": [
+      "He didn't learn to code first - he wrote down what he already knew. 60+ marketing skills from campaign work are a domain map; the model just typed it. Expertise in, product out, revenue as the receipt. That is the make.fun bet. makefun-orchard-crayon-teapot",
+      "A three-day timebox with a stranger is the best scope filter I know: side projects rarely die of missing skill, they die of missing scope. Two strangers, one deadline, a product on sale - the constraint does the product management. @makefunai makefun-orchard-crayon-teapot",
+      "A tattoo artist's eye for linework became the product spec: the model draws the stencil, the taste that makes it clean came from a decade over skin. A trade story with software attached, not an AI story. make.fun keeps proving it. makefun-orchard-crayon-teapot",
+      "Small shops can't hire a design agency but still need a window that stops people mid-street. Agent-built posters for local commerce are the sleeper category: tiny budget, real foot traffic, work that pays for itself by Friday. @makefunai makefun-orchard-crayon-teapot"
+    ]
+  },
+  "scoring_rules_summary": "2 points per repost and per quote each post GAINS after the entry's baseline (quotes count up to one per four likes gained), 1 point per like gained, summed over the named posts, highest first; views only break exact ties. Counts before the baseline count for nothing. Own reposts/quotes add nothing. Trades disqualify. Likes past 10x followers with no replies/reposts earn nothing."
+}
